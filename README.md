@@ -29,11 +29,13 @@ portfolio-website/
 ## 🚀 Getting Started
 
 ### Option 1: Local File
+
 1. Save all three files (`index.html`, `styles.css`, `script.js`) in the same directory
 2. Open `index.html` in your web browser
 3. The website is fully functional offline!
 
 ### Option 2: Web Server
+
 1. Upload the files to your web hosting server
 2. Access via your domain name
 3. All features work seamlessly online
@@ -60,7 +62,11 @@ Edit these sections in `index.html`:
 <p class="hero-description">Your introduction text here...</p>
 
 <!-- Update profile picture -->
-<img src="https://via.placeholder.com/200" alt="Profile Picture" class="profile-pic">
+<img
+  src="https://via.placeholder.com/200"
+  alt="Profile Picture"
+  class="profile-pic"
+/>
 ```
 
 **Replace with your own profile picture URL.**
@@ -71,12 +77,12 @@ In the "Certifications" section, update each certificate card:
 
 ```html
 <div class="certificate-card">
-    <div class="cert-image">
-        <img src="YOUR_IMAGE_URL" alt="Certificate Name">
-    </div>
-    <h3>Your Certificate Title</h3>
-    <p class="cert-issuer">Issued by: Organization Name</p>
-    <p class="cert-description">Description of your certification...</p>
+  <div class="cert-image">
+    <img src="YOUR_IMAGE_URL" alt="Certificate Name" />
+  </div>
+  <h3>Your Certificate Title</h3>
+  <p class="cert-issuer">Issued by: Organization Name</p>
+  <p class="cert-description">Description of your certification...</p>
 </div>
 ```
 
@@ -86,22 +92,22 @@ In the "Featured Projects" section:
 
 ```html
 <div class="project-card">
-    <div class="project-image">
-        <img src="YOUR_PROJECT_IMAGE_URL" alt="Project Name">
-        <div class="project-overlay">
-            <a href="YOUR_PROJECT_LINK" class="project-link">
-                <i class="fas fa-external-link-alt"></i>
-            </a>
-        </div>
+  <div class="project-image">
+    <img src="YOUR_PROJECT_IMAGE_URL" alt="Project Name" />
+    <div class="project-overlay">
+      <a href="YOUR_PROJECT_LINK" class="project-link">
+        <i class="fas fa-external-link-alt"></i>
+      </a>
     </div>
-    <div class="project-content">
-        <h3>Project Name</h3>
-        <p>Project description...</p>
-        <div class="project-tags">
-            <span class="tag">Technology1</span>
-            <span class="tag">Technology2</span>
-        </div>
+  </div>
+  <div class="project-content">
+    <h3>Project Name</h3>
+    <p>Project description...</p>
+    <div class="project-tags">
+      <span class="tag">Technology1</span>
+      <span class="tag">Technology2</span>
     </div>
+  </div>
 </div>
 ```
 
@@ -111,10 +117,10 @@ In the "Contact" section, update social links:
 
 ```html
 <a href="https://linkedin.com/in/yourprofile" class="social-link">
-    <i class="fab fa-linkedin"></i>
+  <i class="fab fa-linkedin"></i>
 </a>
 <a href="https://github.com/yourprofile" class="social-link">
-    <i class="fab fa-github"></i>
+  <i class="fab fa-github"></i>
 </a>
 ```
 
@@ -122,7 +128,7 @@ In the "Contact" section, update social links:
 
 ```html
 <footer class="footer">
-    <p>&copy; 2024 Your Name. All rights reserved.</p>
+  <p>&copy; 2024 Your Name. All rights reserved.</p>
 </footer>
 ```
 
@@ -132,17 +138,18 @@ To change colors globally, edit the CSS variables in `styles.css`:
 
 ```css
 :root {
-    --primary-blue: #1e40af;
-    --secondary-blue: #3b82f6;
-    --primary-red: #dc2626;
-    --secondary-red: #ef4444;
-    /* ... other colors ... */
+  --primary-blue: #1e40af;
+  --secondary-blue: #3b82f6;
+  --primary-red: #dc2626;
+  --secondary-red: #ef4444;
+  /* ... other colors ... */
 }
 ```
 
 ## 📱 Responsive Breakpoints
 
 The website is optimized for:
+
 - **Desktop**: 1024px and above
 - **Tablet**: 769px to 1023px
 - **Mobile**: 480px to 768px
@@ -157,23 +164,29 @@ The website is optimized for:
 ## 🔧 JavaScript Features
 
 ### 1. Smooth Scrolling Navigation
+
 Click any navigation link to smoothly scroll to that section.
 
 ### 2. Contact Form Validation
+
 - Checks for empty fields
 - Validates email format
 - Shows success/error notifications
 
 ### 3. Scroll Progress Bar
+
 Visual indicator at the top showing scroll position.
 
 ### 4. Active Section Highlighting
+
 Navigation links highlight based on current scroll position.
 
 ### 5. Intersection Observer
+
 Elements animate in as they come into view.
 
 ### 6. Mobile Menu
+
 Hamburger menu appears on smaller screens.
 
 ## 🖼️ Using Images
@@ -186,6 +199,7 @@ Replace placeholder images with your own:
 4. **Work Gallery**: Portfolio or achievement images
 
 Use free image services:
+
 - Unsplash: https://unsplash.com
 - Pexels: https://pexels.com
 - Pixabay: https://pixabay.com
@@ -218,19 +232,23 @@ Use free image services:
 ## 🐛 Troubleshooting
 
 ### Images not loading
+
 - Check the image URL is correct
 - Ensure the image host allows external linking
 - Use absolute URLs (starting with http/https)
 
 ### Dark mode not persisting
+
 - Check browser localStorage is enabled
 - Clear browser cache and reload
 
 ### Navigation links not working
+
 - Ensure section IDs match href values
 - Example: `href="#home"` should have matching `id="home"`
 
 ### Form submission not working
+
 - Check browser console for errors
 - Ensure all required fields are filled
 - Valid email format is required
@@ -246,16 +264,19 @@ Use free image services:
 ## 🚀 Deployment Guides
 
 ### Netlify (Free)
+
 1. Push files to GitHub
 2. Connect GitHub to Netlify
 3. Automatic deployment on push
 
 ### Vercel (Free)
+
 1. Upload to Vercel dashboard
 2. Custom domain support
 3. SSL certificate included
 
 ### Traditional Hosting
+
 1. FTP/SFTP upload to server
 2. Ensure all files are in same directory
 3. Make sure scripts/CSS paths are correct
@@ -263,6 +284,7 @@ Use free image services:
 ## 📧 Contact Form Integration
 
 To make the contact form actually send emails, integrate with:
+
 - **Formspree**: https://formspree.io
 - **EmailJS**: https://www.emailjs.com
 - **Basin**: https://usebasin.com
@@ -281,6 +303,7 @@ Free to use and modify for personal and commercial projects.
 ## 🤝 Support
 
 For issues or questions:
+
 1. Check the troubleshooting section
 2. Validate HTML/CSS with online tools
 3. Check browser console for JavaScript errors
@@ -289,5 +312,6 @@ For issues or questions:
 ---
 
 **Created with ❤️ - Happy to help you build your online presence!**
-#   j e s s a d a c h a i  
+#   j e s s a d a c h a i 
+ 
  
